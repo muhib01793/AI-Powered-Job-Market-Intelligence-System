@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Duplicate notebooks
+notebooks/
+Untitled.ipynb
+
+# Datasets
+data/raw/
+data/processed/
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
